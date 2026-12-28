@@ -43,13 +43,3 @@
 
 ---
 
-## Repository Structure
-
-```text
-AOOP_Term5/
-├── Practical/
-└── Project/
-    └── ai-support-ticket-system/
-        ├── backend/    # Spring Boot 4.2.1, Java 21, JPA/Hibernate, MySQL
-        ├── frontend/   # React + Vite web client
-        └── docs/       # Architecture notes and supporting documentation
