@@ -1,7 +1,5 @@
 # SupportFlow AI — Advanced Object-Oriented Programming (AOOP)
 
-Course repository for **Advanced Object-Oriented Programming (B.Tech CSE — 2nd Year, 2nd Term / Term 5)** containing lab practicals and the full-stack capstone project, **SupportFlow AI**.
-
 - **`Practical/`** — Course lab practicals and exercises
 - **`Project/ai-support-ticket-system/`** — Full-stack **AI-Assisted Support Ticket System (`SupportFlow AI`)**
 
